@@ -51,7 +51,7 @@ func main() {
 	mux.HandleFunc("PUT /movies/{id}", updateMovie)
 	mux.HandleFunc("DELETE /movies/{id}", deleteMovie)
 
-	fmt.Println("Server is starting at the port 8000")
+	fmt.Println("Server is starting at the port :8000")
 
 	if err := http.ListenAndServe(":8000", mux); err != nil {
 		log.Fatal(err)
